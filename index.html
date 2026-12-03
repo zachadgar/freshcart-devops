@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshCart - a modern online grocery store demo for a DevOps capstone project.">
+  <title>FreshCart | Fresh groceries, delivered fast</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>🚚 Free delivery on orders above ₹499</span>
+      <span class="topbar-right">Fresh • Fast • Affordable</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="brand-mark">F</span>
+        <span>
+          <strong>FreshCart</strong>
+          <small>Freshness at your door</small>
+        </span>
+      </a>
+
+      <div class="search-wrap">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Search fruits, vegetables, snacks..." aria-label="Search products">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="accountBtn" title="Account">👤<span>Account</span></button>
+        <button class="cart-btn" id="cartBtn">🛒 <span>Cart</span><b id="cartCount">0</b></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">WEEKEND FRESH DEALS</span>
+          <h1>Good food.<br><em>Good mood.</em><br>Delivered.</h1>
+          <p>Shop farm-fresh groceries, everyday essentials and tasty treats — all in one place.</p>
+          <div class="hero-buttons">
+            <button class="primary-btn" id="shopNowBtn">Shop now →</button>
+            <button class="secondary-btn" id="exploreBtn">Explore categories</button>
+          </div>
+          <div class="trust-row">
+            <span>✓ Freshly packed</span>
+            <span>✓ Easy returns</span>
+            <span>✓ Secure checkout</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="blob"></div>
+          <div class="hero-card card-one">🥑<small>Avocado</small><strong>₹89</strong></div>
+          <div class="hero-card card-two">🍓<small>Strawberry</small><strong>₹149</strong></div>
+          <div class="hero-card card-three">🥕<small>Carrots</small><strong>₹49</strong></div>
+          <div class="basket">🧺</div>
+          <div class="floating-pill">⚡ 30 min delivery</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">SHOP BY CATEGORY</span>
+            <h2>Everything you need</h2>
+          </div>
+          <button class="text-btn" id="viewAllBtn">View all →</button>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">POPULAR TODAY</span>
+            <h2>Fresh picks for you</h2>
+          </div>
+          <div class="filter-row">
+            <button class="filter active" data-category="All">All</button>
+            <button class="filter" data-category="Fruits">Fruits</button>
+            <button class="filter" data-category="Vegetables">Vegetables</button>
+            <button class="filter" data-category="Dairy">Dairy</button>
+            <button class="filter" data-category="Snacks">Snacks</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state hidden" id="emptyState">
+          <div>🔎</div>
+          <h3>No products found</h3>
+          <p>Try another search or choose a different category.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-section">
+      <div class="container promo-grid">
+        <div class="promo-copy">
+          <span class="eyebrow">FRESH EVERY DAY</span>
+          <h2>Healthy choices,<br>happier homes.</h2>
+          <p>We carefully source everyday essentials so you can spend less time shopping and more time living.</p>
+          <button class="primary-btn" id="promoBtn">Start shopping →</button>
+        </div>
+        <div class="promo-visual">
+          <div class="promo-circle">🥬</div>
+          <div class="mini-fruit fruit-a">🍅</div>
+          <div class="mini-fruit fruit-b">🍋</div>
+          <div class="mini-fruit fruit-c">🫐</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits">
+      <div class="container benefit-grid">
+        <div class="benefit"><span>🚚</span><div><h3>Fast delivery</h3><p>Get your groceries quickly.</p></div></div>
+        <div class="benefit"><span>🌿</span><div><h3>Fresh quality</h3><p>Handpicked for your home.</p></div></div>
+        <div class="benefit"><span>🔒</span><div><h3>Secure payment</h3><p>Safe and simple checkout.</p></div></div>
+        <div class="benefit"><span>💬</span><div><h3>Helpful support</h3><p>We're here when you need us.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#"><span class="brand-mark">F</span><span><strong>FreshCart</strong><small>Freshness at your door</small></span></a>
+        <p class="footer-text">A modern e-commerce demo created for an end-to-end DevOps capstone project.</p>
+      </div>
+      <div><h4>Shop</h4><a href="#products">All products</a><a href="#categories">Categories</a><a href="#products">Best sellers</a></div>
+      <div><h4>Company</h4><a href="#">About us</a><a href="#">Contact</a><a href="#">Careers</a></div>
+      <div><h4>Support</h4><a href="#">Help center</a><a href="#">Delivery info</a><a href="#">Returns</a></div>
+    </div>
+    <div class="container copyright">© 2026 FreshCart. Demo project for learning and portfolio use.</div>
+  </footer>
+
+  <div class="drawer-overlay hidden" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head"><div><span class="eyebrow">YOUR BAG</span><h2>Shopping cart</h2></div><button class="close-btn" id="closeCart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><div>🛒</div><h3>Your cart is empty</h3><p>Add something delicious.</p></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+      <p>Delivery is free above ₹499.</p>
+      <button class="primary-btn checkout-btn" id="checkoutBtn">Proceed to checkout →</button>
+    </div>
+  </aside>
+
+  <div class="modal hidden" id="accountModal">
+    <div class="modal-card">
+      <button class="close-btn" id="closeAccount">×</button>
+      <div class="modal-icon">👋</div>
+      <span class="eyebrow">WELCOME BACK</span>
+      <h2>Your FreshCart account</h2>
+      <p>Demo login screen — connect this form to your backend later.</p>
+      <input class="form-input" placeholder="Email address" type="email">
+      <input class="form-input" placeholder="Password" type="password">
+      <button class="primary-btn full">Sign in</button>
+      <p class="tiny">For the DevOps project, replace this with your real authentication API.</p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+For educational/demo use. Customize the application, branding and backend before commercial deployment.
