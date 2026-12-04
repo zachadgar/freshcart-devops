@@ -8,4 +8,5 @@ spec:
   ports:
     - port: 80
       targetPort: 80
-  type: LoadBalancer
+      nodePort: 31058
+  type: NodePort
