@@ -26,3 +26,9 @@ Thumbs.db
 # IDE settings
 .vscode/
 .idea/
+
+# Additional sensitive credentials
+id_rsa
+id_ed25519
+credentials
+credentials.*
